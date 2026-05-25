@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>奶龙写真集 | Nai Long Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">🐉</span>
+        <span class="logo-text">奶龙写真</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">首页</a></li>
+        <li><a href="#gallery" class="nav-link">写真集</a></li>
+        <li><a href="#about" class="nav-link">关于奶龙</a></li>
+      </ul>
+      <button class="hamburger" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 主视觉区 -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">✦ 限时收藏 ✦</div>
+      <h1 class="hero-title">
+        <span class="title-line">奶龙</span>
+        <span class="title-line accent">写真集</span>
+      </h1>
+      <p class="hero-subtitle">捕捉每一份可爱，珍藏每一刻温暖</p>
+      <div class="hero-cta">
+        <a href="#gallery" class="btn btn-primary">浏览写真集</a>
+        <a href="#about" class="btn btn-outline">了解更多</a>
+      </div>
+      <div class="floating-emojis">
+        <span class="float-emoji e1">🐉</span>
+        <span class="float-emoji e2">💕</span>
+        <span class="float-emoji e3">⭐</span>
+        <span class="float-emoji e4">🌸</span>
+        <span class="float-emoji e5">✨</span>
+        <span class="float-emoji e6">🎀</span>
+      </div>
+    </div>
+    <div class="hero-dragon">
+      <div class="dragon-illustration">
+        <div class="dragon-body">
+          <div class="dragon-ear left"></div>
+          <div class="dragon-ear right"></div>
+          <div class="dragon-face">
+            <div class="dragon-eye left"><div class="eye-pupil"></div></div>
+            <div class="dragon-eye right"><div class="eye-pupil"></div></div>
+            <div class="dragon-nose"></div>
+            <div class="dragon-mouth"></div>
+            <div class="dragon-blush left"></div>
+            <div class="dragon-blush right"></div>
+          </div>
+          <div class="dragon-belly"></div>
+        </div>
+      </div>
+    </div>
+    <div class="wave-divider"></div>
+  </section>
+
+  <!-- 写真集 -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">📸 写真集</h2>
+        <p class="section-desc">每一张都是独一无二的奶龙瞬间</p>
+      </div>
+
+      <!-- 分类筛选 -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="daily">日常萌照</button>
+        <button class="filter-btn" data-filter="cosplay">cosplay</button>
+        <button class="filter-btn" data-filter="festival">节日特辑</button>
+        <button class="filter-btn" data-filter="art">艺术大片</button>
+      </div>
+
+      <!-- 照片网格 -->
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- JS 动态生成 -->
+      </div>
+
+      <!-- 加载更多 -->
+      <div class="load-more-wrap">
+        <button class="btn btn-primary" id="loadMore">查看更多</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于奶龙 -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-card">
+        <div class="about-icon">🐉</div>
+        <h2 class="about-title">关于奶龙</h2>
+        <p class="about-text">
+          奶龙是一只来自梦幻世界的小龙，圆圆的身材、软软的肚皮，还有那双会说话的大眼睛，
+          让它成为了无数人心中的治愈系萌宠。每一张写真都记录着它最真实、最可爱的瞬间。
+        </p>
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-number" data-count="128">0</span>
+            <span class="stat-label">张写真</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="12">0</span>
+            <span class="stat-label">个系列</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="5">0</span>
+            <span class="stat-label">年陪伴</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">🐉</span>
+          <span>奶龙写真集</span>
+        </div>
+        <p class="footer-text">用镜头记录奶龙的每一个治愈瞬间</p>
+        <p class="footer-copy">&copy; 2026 NaiLong Gallery. Made with 💕</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 灯箱 -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+    <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
